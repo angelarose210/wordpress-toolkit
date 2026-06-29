@@ -16,4 +16,4 @@ Example:
 
 Formats: Hermes, Claude Code, Codex CLI, OpenClaw.
 
-Link: https://github.com/YOUR_USERNAME/wordpress-toolkit
+Link: https://github.com/angelarose210/wordpress-toolkit
